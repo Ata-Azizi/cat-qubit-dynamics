@@ -1,7 +1,7 @@
 # Cat qubit dynamics and bias preserving gates
 
 > [!NOTE]
-> Code rewritten and cleaned up in December 2026. AI assistance was used for code cleanup, debugging, and refinement of the notebook's Markdown documentation.
+> Code rewritten and cleaned up in December 2026. AI assistance was used for debugging, and refinement of the notebook's Markdown documentation.
 
 Lindblad simulations of a dissipatively stabilized cat qubit with QuTiP,
 
